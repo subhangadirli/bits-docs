@@ -17,12 +17,12 @@ All theme defaults live in `theme.yml` and are overridden under `theme_config:` 
 | Key | Default | Description |
 |---|---|---|
 | `lang` | `"en"` | `<html lang="...">` attribute |
-| `branding.title` | `"jk-docs"` | Wordmark text in header and footer |
+| `branding.title` | `"Bits Docs"` | Wordmark text in header and footer |
 | `branding.subtitle` | `"docs"` | Muted suffix beside the wordmark |
-| `branding.logo` | `"/assets/jk-docs-logo.svg"` | Logo asset URL (passed through `asset_url`) |
+| `branding.logo` | `"/assets/bits-docs-logo.svg"` | Logo asset URL (passed through `asset_url`) |
 | `branding.description` | `"..."` | Short summary in the footer brand column |
 | `appearance.default_mode` | `"dark"` | Initial mode before user toggle: `dark`, `light`, or `system` |
-| `typography.font_url` | `""` | Optional stylesheet URL loaded before `jk-docs.css` |
+| `typography.font_url` | `""` | Optional stylesheet URL loaded before `bits-docs.css` |
 | `typography.sans` | Inter / system-ui | Body font family stack |
 | `typography.mono` | system monospace | Code font family stack |
 | `links.github` | repo URL | GitHub icon link in header (omit or blank to hide) |
@@ -32,7 +32,7 @@ All theme defaults live in `theme.yml` and are overridden under `theme_config:` 
 | `hero.primary_label` / `primary_url` | Get started | Primary CTA button on the homepage |
 | `hero.secondary_label` / `secondary_url` | Introduction | Secondary CTA button on the homepage |
 | `edit.base_url` | `""` | Base edit URL (combined with frontmatter `edit_path:`) |
-| `footer.copyright` | `"© 2026 jk-docs"` | Centered footer copyright string |
+| `footer.copyright` | `"© 2026 Bits Docs"` | Centered footer copyright string |
 | `footer.groups` | 3 link columns | List of `{label, links: [{label, url, external}]}` groups |
 
 ## Navigation (`_data/sidebar.yml`)

@@ -1,4 +1,4 @@
-/* jk-docs progressive interactions — zero dependencies, works cleanly offline. */
+/* Bits Docs progressive interactions — zero dependencies, works cleanly offline. */
 (function () {
   var root = document.documentElement;
 
@@ -16,7 +16,7 @@
       root.classList.toggle("dark", nextDark);
       syncThemeLabel();
       try {
-        localStorage.setItem("jk-docs-theme", nextDark ? "dark" : "light");
+        localStorage.setItem("bits-docs-theme", nextDark ? "dark" : "light");
       } catch (e) {
         /* ignore unavailable storage */
       }
@@ -32,8 +32,8 @@
   }
 
   /* 3. Mobile navigation drawer */
-  var drawer = document.getElementById("jk-mobile-nav");
-  var backdrop = document.querySelector(".jk-drawer-backdrop");
+  var drawer = document.getElementById("bd-mobile-nav");
+  var backdrop = document.querySelector(".bd-drawer-backdrop");
   var openBtn = document.querySelector("[data-drawer-open]");
   function setDrawer(open) {
     if (!drawer || !backdrop) return;
@@ -139,14 +139,14 @@
       var li = document.createElement("li");
       var a = document.createElement("a");
       a.href = entry.page.url;
-      a.className = "jk-search-result-link" + (idx === selectedIdx ? " is-selected" : "");
+      a.className = "bd-search-result-link" + (idx === selectedIdx ? " is-selected" : "");
       var title = document.createElement("span");
-      title.className = "jk-search-result-title";
+      title.className = "bd-search-result-title";
       title.textContent = entry.page.title;
       a.appendChild(title);
       if (entry.snippet) {
         var snip = document.createElement("span");
-        snip.className = "jk-search-result-snippet";
+        snip.className = "bd-search-result-snippet";
         snip.textContent = entry.snippet;
         a.appendChild(snip);
       }
@@ -155,10 +155,10 @@
     });
   }
 
-  var dialog = document.getElementById("jk-search-dialog");
-  var modalInput = document.getElementById("jk-search-input");
-  var modalResults = document.getElementById("jk-search-results");
-  var modalEmpty = document.getElementById("jk-search-empty");
+  var dialog = document.getElementById("bd-search-dialog");
+  var modalInput = document.getElementById("bd-search-input");
+  var modalResults = document.getElementById("bd-search-results");
+  var modalEmpty = document.getElementById("bd-search-empty");
   var activeHits = [];
   var selectedIndex = -1;
 
@@ -255,8 +255,8 @@
   });
 
   /* Standalone /search/ page */
-  var pageInput = document.getElementById("jk-page-search-input");
-  var pageResults = document.getElementById("jk-page-search-results");
+  var pageInput = document.getElementById("bd-page-search-input");
+  var pageResults = document.getElementById("bd-page-search-results");
   if (pageInput && pageResults) {
     function runPageSearch(q) {
       if (!q.trim()) {
@@ -266,7 +266,7 @@
       loadIndex().then(function (pages) {
         var hits = queryPages(pages, q);
         if (!hits.length) {
-          pageResults.innerHTML = '<li class="jk-search-hint">No pages match.</li>';
+          pageResults.innerHTML = '<li class="bd-search-hint">No pages match.</li>';
           return;
         }
         renderResultList(pageResults, hits, -1);
@@ -314,7 +314,7 @@
     if (!code) return;
     var btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "jk-copy-btn";
+    btn.className = "bd-copy-btn";
     btn.textContent = "Copy";
     btn.addEventListener("click", function () {
       if (!navigator.clipboard) return;
@@ -359,7 +359,7 @@
     var buttons = Array.prototype.slice.call(tabsEl.querySelectorAll(".tab-btn"));
     if (group) {
       try {
-        var saved = localStorage.getItem("jk-docs-tab:" + group);
+        var saved = localStorage.getItem("bits-docs-tab:" + group);
         if (saved) activateTab(tabsEl, saved);
       } catch (e) {
         /* ignore */
@@ -371,7 +371,7 @@
         activateTab(tabsEl, label);
         if (group) {
           try {
-            localStorage.setItem("jk-docs-tab:" + group, label);
+            localStorage.setItem("bits-docs-tab:" + group, label);
           } catch (e) {
             /* ignore */
           }

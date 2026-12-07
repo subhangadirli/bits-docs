@@ -1,6 +1,6 @@
 ---
 title: Customization
-description: Override theme tokens, fonts, layout hooks, and components without forking jk-docs.
+description: Override theme tokens, fonts, layout hooks, and components without forking Bits Docs.
 section: Customization
 order: 3
 layout: doc
@@ -9,14 +9,14 @@ edit_path: docs/customization.md
 
 # Customization
 
-When using `jk-docs` via `theme:` or `remote_theme:`, Plombir layers your site's files directly on top of the theme. You only add the files or keys you want to change.
+When using `bits-docs` via `theme:` or `remote_theme:`, Plombir layers your site's files directly on top of the theme. You only add the files or keys you want to change.
 
 ## Branding and appearance
 
 Override any subset of `theme.yml` defaults under `theme_config:` in `plombir.yml` — nested mappings deep-merge automatically:
 
 ```yaml title="plombir.yml"
-theme: jk-docs
+theme: bits-docs
 theme_config:
   branding:
     title: Acme
@@ -50,12 +50,12 @@ You can also point `theme_config.typography.font_url` at a stylesheet URL (or se
 
 | Site path | Effect |
 |---|---|
-| `layouts/head_custom.html` | Appended inside `<head>` right after `jk-docs.css` |
+| `layouts/head_custom.html` | Appended inside `<head>` right after `bits-docs.css` |
 | `layouts/body_end.html` | Appended right before `</body>` |
 | `layouts/header.html` | Replaces the sticky top navigation bar |
 | `layouts/footer.html` | Replaces the site footer |
 | `components/ChapterCard.html` | Replaces the homepage chapter card markup |
-| `assets/jk-docs-logo.svg` | Replaces the default brand mark automatically |
+| `assets/bits-docs-logo.svg` | Replaces the default brand mark automatically |
 
 > [!TIP]
 > During `plombir dev`, editing `plombir.yml` or any file inside `themes/` triggers an automatic rebuild and live reload.

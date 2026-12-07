@@ -1,28 +1,28 @@
 ---
 layout: default
 ---
-<main id="main" class="jk-main-flex">
-  <section class="jk-hero">
-    <div class="jk-hero-inner">
+<main id="main" class="bd-main-flex">
+  <section class="bd-hero">
+    <div class="bd-hero-inner">
       {% if theme.branding.logo %}
-      <img src="{{ theme.branding.logo | asset_url }}" alt="" width="72" height="72" class="jk-hero-logo">
+      <img src="{{ theme.branding.logo | asset_url }}" alt="" width="72" height="72" class="bd-hero-logo">
       {% end %}
       {% if theme.hero.eyebrow %}
-      <p class="jk-eyebrow">{{ theme.hero.eyebrow }}</p>
+      <p class="bd-eyebrow">{{ theme.hero.eyebrow }}</p>
       {% end %}
-      <h1 class="jk-hero-title">{% if theme.hero.headline %}{{ theme.hero.headline }}{% else %}{{ title }}{% end %}</h1>
+      <h1 class="bd-hero-title">{% if theme.hero.headline %}{{ theme.hero.headline }}{% else %}{{ title }}{% end %}</h1>
       {% if theme.hero.tagline %}
-      <p class="jk-hero-tagline">{{ theme.hero.tagline }}</p>
+      <p class="bd-hero-tagline">{{ theme.hero.tagline }}</p>
       {% elsif description %}
-      <p class="jk-hero-tagline">{{ description }}</p>
+      <p class="bd-hero-tagline">{{ description }}</p>
       {% end %}
       {% if theme.hero.primary_url %}
-      <div class="jk-hero-actions">
-        <a href="{{ theme.hero.primary_url }}" class="jk-btn-primary">
+      <div class="bd-hero-actions">
+        <a href="{{ theme.hero.primary_url }}" class="bd-btn-primary">
           {% if theme.hero.primary_label %}{{ theme.hero.primary_label }}{% else %}Get started{% end %}
         </a>
         {% if theme.hero.secondary_url %}
-        <a href="{{ theme.hero.secondary_url }}" class="jk-btn-secondary">
+        <a href="{{ theme.hero.secondary_url }}" class="bd-btn-secondary">
           {% if theme.hero.secondary_label %}{{ theme.hero.secondary_label }}{% else %}Learn more{% end %}
         </a>
         {% end %}
@@ -32,10 +32,10 @@ layout: default
   </section>
 
   {% if data.sidebar %}
-  <section class="jk-chapters-section">
-    <div class="jk-container-5xl">
-      <h2 class="jk-section-label">{% if theme.home.chapters_label %}{{ theme.home.chapters_label }}{% else %}Chapters{% end %}</h2>
-      <div class="jk-chapters-grid">
+  <section class="bd-chapters-section">
+    <div class="bd-container-5xl">
+      <h2 class="bd-section-label">{% if theme.home.chapters_label %}{{ theme.home.chapters_label }}{% else %}Chapters{% end %}</h2>
+      <div class="bd-chapters-grid">
         {% for group in data.sidebar %}
         {% component "ChapterCard" group=group %}
         {% end %}
@@ -43,22 +43,22 @@ layout: default
     </div>
   </section>
 
-  <section class="jk-allpages-section">
-    <div class="jk-container-5xl">
-      <div class="jk-allpages-head">
-        <h2 class="jk-section-label">{% if theme.home.all_pages_label %}{{ theme.home.all_pages_label }}{% else %}All pages{% end %}</h2>
+  <section class="bd-allpages-section">
+    <div class="bd-container-5xl">
+      <div class="bd-allpages-head">
+        <h2 class="bd-section-label">{% if theme.home.all_pages_label %}{{ theme.home.all_pages_label }}{% else %}All pages{% end %}</h2>
         {% if theme.home.pages_summary %}
-        <span class="jk-allpages-count">{{ theme.home.pages_summary }}</span>
+        <span class="bd-allpages-count">{{ theme.home.pages_summary }}</span>
         {% end %}
       </div>
-      <div class="jk-allpages-cols">
+      <div class="bd-allpages-cols">
         {% for group in data.sidebar %}
-        <div class="jk-allpages-group">
-          <p class="jk-allpages-title">{{ group.title }}</p>
-          <ul class="jk-allpages-list">
+        <div class="bd-allpages-group">
+          <p class="bd-allpages-title">{{ group.title }}</p>
+          <ul class="bd-allpages-list">
             {% for item in group.items %}
             <li>
-              <a href="{{ item.url }}" class="jk-allpages-link">{{ item.title }}</a>
+              <a href="{{ item.url }}" class="bd-allpages-link">{{ item.title }}</a>
             </li>
             {% end %}
           </ul>

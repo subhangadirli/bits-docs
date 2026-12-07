@@ -1,33 +1,33 @@
-<footer class="jk-footer">
-  <div class="jk-footer-inner">
-    <div class="jk-footer-grid">
-      <div class="jk-footer-brand">
-        <a href="/" class="jk-footer-logo-link">
+<footer class="bd-footer">
+  <div class="bd-footer-inner">
+    <div class="bd-footer-grid">
+      <div class="bd-footer-brand">
+        <a href="/" class="bd-footer-logo-link">
           {% if theme.branding.logo %}
-          <img src="{{ theme.branding.logo | asset_url }}" alt="" width="24" height="24" class="jk-footer-logo">
+          <img src="{{ theme.branding.logo | asset_url }}" alt="" width="24" height="24" class="bd-footer-logo">
           {% end %}
           <span>{% if theme.branding.title %}{{ theme.branding.title }}{% else %}{{ site.title }}{% end %}</span>
           {% if theme.branding.subtitle %}
-          <span class="jk-muted">{{ theme.branding.subtitle }}</span>
+          <span class="bd-muted">{{ theme.branding.subtitle }}</span>
           {% end %}
         </a>
         {% if theme.branding.description %}
-        <p class="jk-footer-desc">{{ theme.branding.description }}</p>
+        <p class="bd-footer-desc">{{ theme.branding.description }}</p>
         {% elsif site.description %}
-        <p class="jk-footer-desc">{{ site.description }}</p>
+        <p class="bd-footer-desc">{{ site.description }}</p>
         {% end %}
       </div>
 
       {% for group in theme.footer.groups %}
-      <nav aria-label="{{ group.label }}" class="jk-footer-col">
-        <p class="jk-footer-heading">{{ group.label }}</p>
-        <ul class="jk-footer-list">
+      <nav aria-label="{{ group.label }}" class="bd-footer-col">
+        <p class="bd-footer-heading">{{ group.label }}</p>
+        <ul class="bd-footer-list">
           {% for link in group.links %}
           <li>
             {% if link.external == "true" %}
-            <a href="{{ link.url }}" class="jk-footer-link" target="_blank" rel="noreferrer noopener">{{ link.label }}</a>
+            <a href="{{ link.url }}" class="bd-footer-link" target="_blank" rel="noreferrer noopener">{{ link.label }}</a>
             {% else %}
-            <a href="{{ link.url }}" class="jk-footer-link">{{ link.label }}</a>
+            <a href="{{ link.url }}" class="bd-footer-link">{{ link.label }}</a>
             {% end %}
           </li>
           {% end %}
@@ -36,27 +36,27 @@
       {% end %}
     </div>
 
-    <p class="jk-footer-meta">
+    <p class="bd-footer-meta">
       {% if theme.footer.copyright %}
       <span>{{ theme.footer.copyright }}</span>
       {% end %}
       {% if theme.footer.code_license_label %}
-      <span aria-hidden="true" class="jk-footer-dot">&middot;</span>
-      <span class="jk-footer-license">
+      <span aria-hidden="true" class="bd-footer-dot">&middot;</span>
+      <span class="bd-footer-license">
         Code
         {% if theme.footer.code_license_url %}
-        <a href="{{ theme.footer.code_license_url }}" class="jk-inline-link">{{ theme.footer.code_license_label }}</a>
+        <a href="{{ theme.footer.code_license_url }}" class="bd-inline-link">{{ theme.footer.code_license_label }}</a>
         {% else %}
         <span>{{ theme.footer.code_license_label }}</span>
         {% end %}
       </span>
       {% end %}
       {% if theme.footer.text_license_label %}
-      <span aria-hidden="true" class="jk-footer-dot">&middot;</span>
-      <span class="jk-footer-license">
+      <span aria-hidden="true" class="bd-footer-dot">&middot;</span>
+      <span class="bd-footer-license">
         Text
         {% if theme.footer.text_license_url %}
-        <a href="{{ theme.footer.text_license_url }}" target="_blank" rel="license noreferrer noopener" class="jk-inline-link">{{ theme.footer.text_license_label }}</a>
+        <a href="{{ theme.footer.text_license_url }}" target="_blank" rel="license noreferrer noopener" class="bd-inline-link">{{ theme.footer.text_license_label }}</a>
         {% else %}
         <span>{{ theme.footer.text_license_label }}</span>
         {% end %}

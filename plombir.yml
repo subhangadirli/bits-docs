@@ -1,7 +1,7 @@
 site:
-  title: jk-docs
-  description: Dark elegant documentation theme for Plombir.
-  url: https://subhangadirli.github.io/jk-docs
+  title: Bits Docs
+  description: Dark elegant documentation theme for Plombir, styled with the Bits UI palette.
+  url: https://subhangadirli.github.io/bits-docs
 
 build:
   output: dist
@@ -17,14 +17,14 @@ collections:
 theme_config:
   lang: en
   branding:
-    title: jk-docs
+    title: Bits Docs
     subtitle: docs
-    logo: /assets/jk-docs-logo.svg
+    logo: /assets/bits-docs-logo.svg
     description: Dark, minimal, fast documentation theme for Plombir.
   appearance:
     default_mode: dark
   links:
-    github: https://github.com/subhangadirli/jk-docs
+    github: https://github.com/subhangadirli/bits-docs
   hero:
     eyebrow: Documentation
     headline: Own your docs.
@@ -38,7 +38,7 @@ theme_config:
     all_pages_label: All pages
     pages_summary: 5 pages
   edit:
-    base_url: https://github.com/subhangadirli/jk-docs/edit/main/content/
+    base_url: https://github.com/subhangadirli/bits-docs/edit/main/content/
     label: Edit this page on GitHub
     prompt: Found a mistake?
   not_found:
@@ -50,14 +50,14 @@ theme_config:
     secondary_label: Introduction
     secondary_url: /docs/introduction/
   footer:
-    copyright: "© 2026 jk-docs"
+    copyright: "© 2026 Bits Docs"
     code_license_label: Unlicense
-    code_license_url: https://github.com/subhangadirli/jk-docs/blob/main/LICENSE
+    code_license_url: https://github.com/subhangadirli/bits-docs/blob/main/LICENSE
     groups:
       - label: Project
         links:
           - label: Source
-            url: https://github.com/subhangadirli/jk-docs
+            url: https://github.com/subhangadirli/bits-docs
             external: "true"
           - label: Plombir
             url: https://github.com/subhangadirli/plombir

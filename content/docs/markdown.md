@@ -9,7 +9,7 @@ edit_path: docs/markdown.md
 
 # Markdown & components
 
-Every Plombir Markdown feature is styled to match the `jk-docs` monochrome surface palette in both dark and light modes.
+Every Plombir Markdown feature is styled to match the `bits-docs` monochrome surface palette in both dark and light modes.
 
 ## Callouts
 
@@ -32,15 +32,15 @@ Tabs sharing the same `group` attribute stay synchronized across the entire docu
 :::tabs group="install"
 :::tab Remote theme (recommended)
 ```yaml
-remote_theme: subhangadirli/jk-docs@v1.0.0
+remote_theme: subhangadirli/bits-docs@v1.0.0
 ```
 :::tab Local theme
 ```bash
-plombir theme add subhangadirli/jk-docs
+plombir theme add subhangadirli/bits-docs
 ```
 :::tab Starter template
 ```bash
-plombir new my-docs --template subhangadirli/jk-docs
+plombir new my-docs --template subhangadirli/bits-docs
 ```
 :::
 

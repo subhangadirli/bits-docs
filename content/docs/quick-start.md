@@ -1,6 +1,6 @@
 ---
 title: Quick start
-description: Install jk-docs as a local theme, remote_theme, or starter template and build your site.
+description: Install Bits Docs as a local theme, remote_theme, or starter template and build your site.
 section: Getting started
 order: 2
 layout: doc
@@ -9,7 +9,7 @@ edit_path: docs/quick-start.md
 
 # Quick start
 
-You can use **jk-docs** in three ways depending on whether you want upstream theme updates or a standalone copy you own outright.
+You can use **Bits Docs** (`bits-docs`) in three ways depending on whether you want upstream theme updates or a standalone copy you own outright.
 
 ## Choose an installation method
 
@@ -23,7 +23,7 @@ site:
   description: Documentation for my project.
   url: https://docs.example.com
 
-remote_theme: subhangadirli/jk-docs@v1.0.0
+remote_theme: subhangadirli/bits-docs@v1.0.0
 
 theme_config:
   branding:
@@ -34,23 +34,23 @@ theme_config:
 ```
 
 :::tab Local theme
-Install into `themes/jk-docs/` so the theme lives alongside your repo and updates only when you run `plombir theme update`:
+Install into `themes/bits-docs/` so the theme lives alongside your repo and updates only when you run `plombir theme update`:
 
 ```bash
-plombir theme add subhangadirli/jk-docs
+plombir theme add subhangadirli/bits-docs
 ```
 
 Then enable it in `plombir.yml`:
 
 ```yaml title="plombir.yml"
-theme: jk-docs
+theme: bits-docs
 ```
 
 :::tab Starter template
 Scaffold a complete, self-contained documentation site from this repository:
 
 ```bash
-plombir new my-docs --template subhangadirli/jk-docs
+plombir new my-docs --template subhangadirli/bits-docs
 cd my-docs
 plombir dev
 ```

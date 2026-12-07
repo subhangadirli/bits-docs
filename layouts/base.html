@@ -12,7 +12,7 @@
     {% if theme.typography.font_url %}
     <link rel="stylesheet" href="{{ theme.typography.font_url }}">
     {% end %}
-    <link rel="stylesheet" href="/assets/jk-docs.css">
+    <link rel="stylesheet" href="/assets/bits-docs.css">
     {% if theme.typography.sans %}
     <style>:root { --font-sans: {{ theme.typography.sans | raw }}; {% if theme.typography.mono %}--font-mono: {{ theme.typography.mono | raw }};{% end %} }</style>
     {% end %}
@@ -20,7 +20,7 @@
     <script>
       (function () {
         try {
-          var stored = localStorage.getItem("jk-docs-theme");
+          var stored = localStorage.getItem("bits-docs-theme");
           var mode = document.documentElement.getAttribute("data-default-mode") || "dark";
           var dark = stored
             ? stored === "dark"
@@ -33,13 +33,13 @@
       })();
     </script>
   </head>
-  <body class="jk-body">
-    <a href="#main" class="jk-skip-link">Skip to content</a>
+  <body class="bd-body">
+    <a href="#main" class="bd-skip-link">Skip to content</a>
     {% include "header" %}
     {% include "mobile_nav" %}
     {{ content }}
     {% include "search_dialog" %}
-    <script src="/assets/jk-docs.js" defer></script>
+    <script src="/assets/bits-docs.js" defer></script>
     {% include "body_end" %}
   </body>
 </html>

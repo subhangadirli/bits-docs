@@ -1,14 +1,14 @@
-<a href="{{ group.url }}" class="jk-chapter-card">
-  <span class="jk-chapter-top">
-    <span class="jk-chapter-title">{{ group.title }}</span>
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="jk-chapter-arrow" aria-hidden="true">
+<a href="{{ group.url }}" class="bd-chapter-card">
+  <span class="bd-chapter-top">
+    <span class="bd-chapter-title">{{ group.title }}</span>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bd-chapter-arrow" aria-hidden="true">
       <path d="M5 12h14M13 6l6 6-6 6"/>
     </svg>
   </span>
   {% if group.description %}
-  <span class="jk-chapter-desc">{{ group.description }}</span>
+  <span class="bd-chapter-desc">{{ group.description }}</span>
   {% end %}
   {% if group.count %}
-  <span class="jk-chapter-count">{{ group.count }}</span>
+  <span class="bd-chapter-count">{{ group.count }}</span>
   {% end %}
 </a>
