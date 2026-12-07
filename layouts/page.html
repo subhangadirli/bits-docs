@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<main id="main" class="jk-page-main">
+  <article class="jk-doc-article">
+    <header class="jk-doc-header">
+      <h1 class="jk-doc-title">{{ title }}</h1>
+      {% if description %}
+      <p class="jk-doc-desc">{{ description }}</p>
+      {% end %}
+    </header>
+    <div class="prose-docs">
+      {{ content }}
+    </div>
+  </article>
+</main>

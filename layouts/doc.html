@@ -1,0 +1,86 @@
+---
+layout: base
+---
+<div class="jk-docs-shell">
+  <aside class="jk-sidebar-aside">
+    <nav aria-label="Documentation" class="jk-sidebar-nav no-scrollbar">
+      {% include "sidebar" %}
+    </nav>
+  </aside>
+
+  <main id="main" class="jk-doc-main">
+    <article class="jk-doc-article">
+      <header class="jk-doc-header">
+        {% if section %}
+        <p class="jk-doc-section">{{ section }}</p>
+        {% end %}
+        <div class="jk-doc-title-row">
+          <h1 class="jk-doc-title">{{ title }}</h1>
+          {% if badge %}
+          <span class="jk-doc-badge">{{ badge }}</span>
+          {% end %}
+        </div>
+        {% if description %}
+        <p class="jk-doc-desc">{{ description }}</p>
+        {% end %}
+      </header>
+
+      <div class="prose-docs">
+        {{ content }}
+      </div>
+
+      {% if prev.url %}
+      <nav aria-label="Previous and next page" class="jk-pager">
+        <a href="{{ prev.url }}" rel="prev" class="jk-pager-card">
+          <span class="jk-pager-label">Previous</span>
+          <span class="jk-pager-title">{{ prev.title }}</span>
+        </a>
+        {% if next.url %}
+        <a href="{{ next.url }}" rel="next" class="jk-pager-card jk-pager-next">
+          <span class="jk-pager-label">Next</span>
+          <span class="jk-pager-title">{{ next.title }}</span>
+        </a>
+        {% else %}
+        <span></span>
+        {% end %}
+      </nav>
+      {% elsif next.url %}
+      <nav aria-label="Previous and next page" class="jk-pager">
+        <span></span>
+        <a href="{{ next.url }}" rel="next" class="jk-pager-card jk-pager-next">
+          <span class="jk-pager-label">Next</span>
+          <span class="jk-pager-title">{{ next.title }}</span>
+        </a>
+      </nav>
+      {% end %}
+
+      {% if theme.edit.base_url %}
+      {% if edit_path %}
+      <p class="jk-edit-note">
+        {% if theme.edit.prompt %}{{ theme.edit.prompt }}{% else %}Found a mistake?{% end %}
+        <a href="{{ theme.edit.base_url }}{{ edit_path }}" target="_blank" rel="noreferrer noopener" class="jk-edit-link">{% if theme.edit.label %}{{ theme.edit.label }}{% else %}Edit this page on GitHub{% end %}</a>.
+      </p>
+      {% end %}
+      {% end %}
+    </article>
+  </main>
+
+  <aside class="jk-toc-aside">
+    <div class="jk-toc-inner no-scrollbar">
+      {% if toc %}
+      <nav aria-labelledby="toc-heading" class="jk-toc">
+        <p id="toc-heading" class="jk-toc-heading">On this page</p>
+        <ul class="jk-toc-list">
+          {% for h in toc %}
+          {% if h.level == "2" %}
+          <li><a href="#{{ h.id }}" data-toc-link class="jk-toc-link jk-toc-l2">{{ h.text }}</a></li>
+          {% elsif h.level == "3" %}
+          <li><a href="#{{ h.id }}" data-toc-link class="jk-toc-link jk-toc-l3">{{ h.text }}</a></li>
+          {% end %}
+          {% end %}
+        </ul>
+      </nav>
+      {% end %}
+    </div>
+  </aside>
+</div>

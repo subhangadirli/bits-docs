@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<main id="main" class="jk-search-page">
+  <header class="jk-doc-header">
+    <p class="jk-doc-section">Search</p>
+    <h1 class="jk-doc-title">{{ title }}</h1>
+    {% if description %}
+    <p class="jk-doc-desc">{{ description }}</p>
+    {% end %}
+  </header>
+
+  <form action="/search/" method="get" role="search" class="jk-search-page-form">
+    <label for="jk-page-search-input" class="sr-only">Search documentation</label>
+    <input
+      type="search"
+      id="jk-page-search-input"
+      name="q"
+      class="jk-search-page-input"
+      placeholder="Search headings, body, tags..."
+      autocomplete="off"
+    >
+  </form>
+
+  <noscript>
+    <p class="jk-search-noscript">Search requires JavaScript. Browse all pages from the <a href="/" class="jk-edit-link">documentation home</a>.</p>
+  </noscript>
+
+  <ul id="jk-page-search-results" class="jk-search-page-results"></ul>
+</main>

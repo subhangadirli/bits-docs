@@ -1,0 +1,16 @@
+{% if data.sidebar %}
+<div class="jk-drawer-backdrop" data-drawer-close hidden></div>
+<div id="jk-mobile-nav" class="jk-drawer" role="dialog" aria-modal="true" aria-label="Documentation navigation" hidden>
+  <div class="jk-drawer-head">
+    <span class="jk-drawer-title">Documentation</span>
+    <button type="button" class="jk-drawer-close" data-drawer-close aria-label="Close navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="jk-icon-16" aria-hidden="true">
+        <path d="M18 6 6 18M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+  <nav class="jk-drawer-nav" aria-label="Documentation">
+    {% include "sidebar" %}
+  </nav>
+</div>
+{% end %}

@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<main id="main" class="jk-not-found">
+  <p class="jk-doc-section">{% if theme.not_found.eyebrow %}{{ theme.not_found.eyebrow }}{% else %}404{% end %}</p>
+  <h1 class="jk-doc-title">{% if theme.not_found.title %}{{ theme.not_found.title }}{% else %}Page not found{% end %}</h1>
+  <p class="jk-not-found-text">
+    {% if theme.not_found.message %}{{ theme.not_found.message }}{% else %}That page doesn't exist — it may have been renamed.{% end %}
+    Press <kbd class="jk-kbd" data-search-kbd>Ctrl K</kbd> to search.
+  </p>
+  <div class="jk-not-found-actions">
+    <a href="{% if theme.not_found.primary_url %}{{ theme.not_found.primary_url }}{% else %}/{% end %}" class="jk-btn-secondary jk-btn-sm">
+      {% if theme.not_found.primary_label %}{{ theme.not_found.primary_label }}{% else %}Documentation home{% end %}
+    </a>
+    {% if theme.not_found.secondary_url %}
+    <a href="{{ theme.not_found.secondary_url }}" class="jk-btn-secondary jk-btn-sm">
+      {% if theme.not_found.secondary_label %}{{ theme.not_found.secondary_label }}{% else %}Introduction{% end %}
+    </a>
+    {% end %}
+  </div>
+</main>

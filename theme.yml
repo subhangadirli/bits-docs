@@ -1,0 +1,83 @@
+name: jk-docs
+version: 1.0.0
+description: Dark elegant documentation theme for Plombir.
+author: Subhan Gadirli
+license: Unlicense
+homepage: https://github.com/subhangadirli/jk-docs
+
+config:
+  lang: en
+  branding:
+    title: jk-docs
+    subtitle: docs
+    logo: /assets/jk-docs-logo.svg
+    description: Dark, minimal, fast documentation theme for Plombir.
+  appearance:
+    default_mode: dark
+  typography:
+    font_url: ""
+    sans: "'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif"
+    mono: "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+  links:
+    github: https://github.com/subhangadirli/jk-docs
+  hero:
+    eyebrow: Documentation
+    headline: Own your docs.
+    tagline: A dark, minimal documentation theme for Plombir with collapsible navigation, live search, keyboard shortcuts, and zero JavaScript bloat.
+    primary_label: Get started
+    primary_url: /docs/quick-start/
+    secondary_label: Introduction
+    secondary_url: /docs/introduction/
+  home:
+    chapters_label: Chapters
+    all_pages_label: All pages
+    pages_summary: ""
+  edit:
+    base_url: ""
+    label: Edit this page on GitHub
+    prompt: Found a mistake?
+  not_found:
+    eyebrow: "404"
+    title: Page not found
+    message: That page doesn't exist — it may have been renamed. Try the search or start from the beginning.
+    primary_label: Documentation home
+    primary_url: /
+    secondary_label: Introduction
+    secondary_url: /docs/introduction/
+  footer:
+    copyright: "© 2026 jk-docs"
+    code_license_label: Unlicense
+    code_license_url: https://github.com/subhangadirli/jk-docs/blob/main/LICENSE
+    text_license_label: ""
+    text_license_url: ""
+    groups:
+      - label: Project
+        links:
+          - label: Source
+            url: https://github.com/subhangadirli/jk-docs
+            external: "true"
+          - label: Plombir
+            url: https://github.com/subhangadirli/plombir
+            external: "true"
+      - label: Documentation
+        links:
+          - label: Introduction
+            url: /docs/introduction/
+            external: "false"
+          - label: Quick start
+            url: /docs/quick-start/
+            external: "false"
+          - label: Customization
+            url: /docs/customization/
+            external: "false"
+      - label: Reference
+        links:
+          - label: Markdown & components
+            url: /docs/markdown/
+            external: "false"
+          - label: Configuration
+            url: /docs/configuration/
+            external: "false"
+          - label: Search
+            url: /search/
+            external: "false"

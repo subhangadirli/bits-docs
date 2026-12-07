@@ -1,0 +1,27 @@
+- title: Getting started
+  description: What jk-docs is, how to install it as a theme or starter template, and how to ship your first site.
+  url: /docs/introduction/
+  count: 2 pages
+  items:
+    - title: Introduction
+      url: /docs/introduction/
+    - title: Quick start
+      url: /docs/quick-start/
+
+- title: Customization
+  description: Tune branding, colors, typography, navigation, footer columns, and custom layout hooks.
+  url: /docs/customization/
+  count: 1 page
+  items:
+    - title: Customization
+      url: /docs/customization/
+
+- title: Reference
+  description: Complete theme_config schema, frontmatter fields, Markdown callouts, tabs, and code blocks.
+  url: /docs/configuration/
+  count: 2 pages
+  items:
+    - title: Configuration
+      url: /docs/configuration/
+    - title: Markdown & components
+      url: /docs/markdown/

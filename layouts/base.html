@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="{% if theme.lang %}{{ theme.lang }}{% else %}en{% end %}" class="h-full" data-default-mode="{% if theme.appearance.default_mode %}{{ theme.appearance.default_mode }}{% else %}dark{% end %}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {{ seo_head }}
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0d">
+    {% if theme.branding.logo %}
+    <link rel="icon" href="{{ theme.branding.logo | asset_url }}" type="image/svg+xml">
+    {% end %}
+    {% if theme.typography.font_url %}
+    <link rel="stylesheet" href="{{ theme.typography.font_url }}">
+    {% end %}
+    <link rel="stylesheet" href="/assets/jk-docs.css">
+    {% if theme.typography.sans %}
+    <style>:root { --font-sans: {{ theme.typography.sans | raw }}; {% if theme.typography.mono %}--font-mono: {{ theme.typography.mono | raw }};{% end %} }</style>
+    {% end %}
+    {% include "head_custom" %}
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("jk-docs-theme");
+          var mode = document.documentElement.getAttribute("data-default-mode") || "dark";
+          var dark = stored
+            ? stored === "dark"
+            : (mode === "dark" ? true : (mode === "light" ? false : window.matchMedia("(prefers-color-scheme: dark)").matches));
+          document.documentElement.classList.toggle("dark", dark);
+        } catch (e) {
+          var fallback = document.documentElement.getAttribute("data-default-mode") !== "light";
+          document.documentElement.classList.toggle("dark", fallback);
+        }
+      })();
+    </script>
+  </head>
+  <body class="jk-body">
+    <a href="#main" class="jk-skip-link">Skip to content</a>
+    {% include "header" %}
+    {% include "mobile_nav" %}
+    {{ content }}
+    {% include "search_dialog" %}
+    <script src="/assets/jk-docs.js" defer></script>
+    {% include "body_end" %}
+  </body>
+</html>
